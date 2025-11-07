@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "insight-agent-engine"
+version = "0.1.0"
+description = "Headless Python library for advanced marketing analysis using AI agents"
+authors = ["InsightAgent <team@insightagent.ai>"]
+readme = "README.md"
+packages = [{include = "insight_agent"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+langgraph = "^0.2.0"
+langchain = "^0.3.0"
+langchain-openai = "^0.2.0"
+pydantic = "^2.0"
+pandas = "^2.0"
+numpy = "^1.24"
+fastapi = "^0.115.0"
+uvicorn = "^0.32.0"
+python-multipart = "^0.0.9"
+
+[tool.poetry.dev-dependencies]
+pytest = "^8.0"
+black = "^24.0"
+ruff = "^0.6"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
